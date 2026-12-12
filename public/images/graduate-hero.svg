@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3e4dc"/>
+      <stop offset="55%" stop-color="#e8c9c6"/>
+      <stop offset="100%" stop-color="#c9b09a"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#sky)"/>
+  <ellipse cx="450" cy="1180" rx="420" ry="180" fill="#b7aa96" opacity=".45"/>
+  <circle cx="450" cy="430" r="118" fill="#f0d8cc"/>
+  <path d="M280 1180c20-280 70-430 170-500 40-20 80-24 120-8 110 70 160 230 180 508" fill="#5c4a45"/>
+  <path d="M300 700c40-90 250-90 300 8-30 170-250 190-300-8Z" fill="#6d4e4a"/>
+  <path d="M250 390l200-70 210 74-206 62z" fill="#2f2724"/>
+  <rect x="430" y="250" width="10" height="80" fill="#2f2724"/>
+  <path d="M440 250l90 22-4 14-86-18z" fill="#c6a56b"/>
+  <text x="450" y="1080" text-anchor="middle" fill="#493b39" opacity=".45" font-family="Georgia, serif" font-size="22" letter-spacing="6">PORTRAIT</text>
+</svg>

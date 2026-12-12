@@ -1,0 +1,319 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-serif: 'Cormorant Garamond', 'Times New Roman', serif;
+  --font-sans: 'Be Vietnam Pro', 'Segoe UI', sans-serif;
+  --font-script: 'Great Vibes', 'Segoe Script', cursive;
+  --color-ivory: #fbf7f1;
+  --color-blush: #ebcfd3;
+  --color-rose: #bd8790;
+  --color-gold: #c6a56b;
+  --color-ink: #493b39;
+  --color-sage: #a4ae99;
+  --color-line: #e8dcd2;
+  --color-paper: #fffefc;
+}
+
+:root {
+  --ivory: #fbf7f1;
+  --blush: #ebcfd3;
+  --rose: #bd8790;
+  --gold: #c6a56b;
+  --ink: #493b39;
+  --sage: #a4ae99;
+  --line: #e8dcd2;
+  --paper: #fffefc;
+  color: var(--ink);
+  background: var(--ivory);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(235, 207, 211, 0.38), transparent 46%),
+    radial-gradient(ellipse at 88% 18%, rgba(198, 165, 107, 0.12), transparent 40%),
+    radial-gradient(ellipse at 50% 100%, rgba(164, 174, 153, 0.16), transparent 48%),
+    var(--ivory);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: rgba(189, 135, 144, 0.28);
+  color: var(--ink);
+}
+
+.paper-grain {
+  position: relative;
+}
+
+.paper-grain::before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0.07;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+
+.ornament-line {
+  height: 1px;
+  width: 4.5rem;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.btn-invite {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 2.85rem;
+  padding: 0.7rem 1.45rem;
+  border: 1px solid var(--gold);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.68rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-family: var(--font-sans);
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.btn-invite:hover {
+  background: var(--blush);
+}
+
+.invite-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.invite-link::after {
+  content: '';
+  display: block;
+  width: 2.4rem;
+  height: 1px;
+  background: var(--gold);
+  transition: width 0.35s ease;
+}
+
+.invite-link:hover::after {
+  width: 3.4rem;
+}
+
+.portrait-mat {
+  position: relative;
+  padding: 0.7rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: 0 22px 48px -34px rgba(73, 59, 57, 0.42);
+}
+
+.portrait-mat::before {
+  content: '';
+  position: absolute;
+  inset: 0.38rem;
+  border: 1px solid color-mix(in srgb, var(--gold) 42%, transparent);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.btn-invite:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.btn-invite:focus-visible,
+.invite-link:focus-visible,
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.frame-photo {
+  position: relative;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: 0 18px 40px -28px rgba(73, 59, 57, 0.45);
+}
+
+.frame-photo::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid color-mix(in srgb, var(--gold) 55%, transparent);
+  pointer-events: none;
+}
+
+.wax-seal {
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 35% 30%, #d7a3aa, var(--rose) 55%, #9a6a72);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    0 8px 16px -10px rgba(73, 59, 57, 0.55);
+  border: 1px solid color-mix(in srgb, var(--gold) 70%, var(--rose));
+}
+
+.petal {
+  position: absolute;
+  width: 14px;
+  height: 22px;
+  background: radial-gradient(circle at 30% 30%, #f7e4e6, var(--blush) 60%, var(--rose));
+  border-radius: 70% 70% 60% 60%;
+  opacity: 0.45;
+  animation: petal-drift 18s linear infinite;
+  pointer-events: none;
+}
+
+.petal:nth-child(2) {
+  width: 10px;
+  height: 16px;
+  animation-duration: 22s;
+  animation-delay: -6s;
+  opacity: 0.32;
+}
+
+.petal:nth-child(3) {
+  width: 12px;
+  height: 18px;
+  animation-duration: 26s;
+  animation-delay: -12s;
+  opacity: 0.28;
+}
+
+.leaf-sway {
+  transform-origin: center bottom;
+  animation: leaf-sway 7s ease-in-out infinite;
+}
+
+.shimmer-line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--gold) 80%, white),
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: line-shimmer 6s ease-in-out infinite;
+}
+
+@keyframes petal-drift {
+  0% {
+    transform: translate3d(0, -8vh, 0) rotate(0deg);
+  }
+  100% {
+    transform: translate3d(12vw, 110vh, 0) rotate(160deg);
+  }
+}
+
+@keyframes leaf-sway {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes line-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@keyframes draw-rule {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.draw-rule {
+  transform-origin: center;
+  animation: draw-rule 1.2s ease forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .petal,
+  .leaf-sway,
+  .shimmer-line,
+  .draw-rule {
+    animation: none;
+  }
+
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+}
+
+@media (min-width: 320px) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
