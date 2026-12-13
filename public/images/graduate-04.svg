@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
-  <rect width="1200" height="800" fill="#e6d2c6"/>
-  <rect x="80" y="90" width="1040" height="620" fill="#f4e7dc"/>
-  <circle cx="430" cy="360" r="88" fill="#e4c6b8"/>
-  <circle cx="700" cy="350" r="80" fill="#debfb0"/>
-  <path d="M220 710c40-180 120-260 210-280 80 30 140 34 230 0 90 30 170 90 230 280" fill="#55433f"/>
-  <text x="600" y="660" text-anchor="middle" fill="#a4ae99" font-family="Georgia, serif" font-size="22" letter-spacing="6">TOGETHER</text>
-</svg>

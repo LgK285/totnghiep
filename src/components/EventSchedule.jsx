@@ -12,9 +12,9 @@ export default function EventSchedule({ invitation }) {
       <p className="text-center font-sans text-[0.68rem] tracking-[0.38em] text-rose uppercase">
         The hours
       </p>
-      <h2 className="mt-3 text-center font-serif text-[clamp(2rem,4vw,3.5rem)]">Lịch trình</h2>
+      <h2 className="mt-3 text-center font-serif text-[clamp(2rem,4vw,3.5rem)] text-rose">Lịch trình</h2>
 
-      <ol className="relative mx-auto mt-14 max-w-xl">
+      <ol className="relative mx-auto mt-14 max-w-2xl rounded-[2rem] border border-line bg-paper/70 px-5 py-8 shadow-[0_24px_70px_-52px_rgba(41,72,95,0.55)] md:px-8">
         <span
           className="absolute top-1 bottom-1 left-[7rem] w-px bg-line md:left-[8.4rem]"
           aria-hidden="true"

@@ -10,17 +10,17 @@ export default function HeroSection({ invitation, onExplore }) {
     <section
       id="hero"
       tabIndex={-1}
-      className="relative mx-auto grid max-w-[1100px] items-center gap-8 px-[clamp(1.25rem,4vw,2rem)] pt-[clamp(3rem,8vh,6rem)] pb-16 outline-none md:grid-cols-12 md:gap-12 md:pb-24"
+      className="relative mx-auto grid max-w-[1100px] items-center gap-8 overflow-hidden px-[clamp(1.25rem,4vw,2rem)] pt-[clamp(3rem,8vh,6rem)] pb-16 outline-none md:grid-cols-12 md:gap-12 md:pb-24"
     >
       <CornerFlourish className="absolute top-6 left-3 hidden h-16 w-16 md:block" position="tl" />
 
       <div className="order-1 md:col-span-6">
         <p className="font-sans text-[0.68rem] tracking-[0.38em] text-rose uppercase">{event.kicker}</p>
-        <h1 className="mt-4 font-serif text-[clamp(2.5rem,6vw,5.1rem)] leading-[0.95] font-medium text-ink">
+        <h1 className="mt-4 font-serif text-[clamp(2.5rem,6vw,5.1rem)] leading-[0.95] font-medium text-rose">
           {event.title}
         </h1>
         <p className="mt-5 flex items-baseline gap-2 whitespace-nowrap">
-          <span className="font-serif text-[clamp(1.7rem,6vw,3rem)] leading-[1.15] font-medium text-ink">
+          <span className="font-serif text-[clamp(1.7rem,6vw,3rem)] leading-[1.15] font-medium text-rose">
             {graduate.fullName.slice(0, -graduate.firstName.length).trim()}
           </span>
           <span className="font-script text-[clamp(1.9rem,6vw,2.9rem)] leading-none text-rose">
@@ -61,7 +61,7 @@ export default function HeroSection({ invitation, onExplore }) {
               src={accent.src}
               alt={accent.alt}
               objectPosition={accent.objectPosition}
-              className="aspect-square w-full shadow-[0_16px_30px_-22px_rgba(73,59,57,0.55)]"
+              className="aspect-square w-full shadow-[0_16px_30px_-22px_rgba(41,72,95,0.55)]"
             />
           </div>
         ) : null}

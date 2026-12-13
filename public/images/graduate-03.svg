@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" preserveAspectRatio="xMidYMid slice">
-  <rect width="900" height="1125" fill="#cfc3b6"/>
-  <path d="M120 430l330-130 340 140-334 118z" fill="#2c2422"/>
-  <rect x="430" y="180" width="16" height="140" fill="#2c2422"/>
-  <path d="M438 180l160 40-8 22-152-34z" fill="#c6a56b"/>
-  <circle cx="450" cy="620" r="70" fill="#e8d5c8" opacity=".5"/>
-  <text x="450" y="900" text-anchor="middle" fill="#493b39" opacity=".4" font-family="Georgia, serif" font-size="20" letter-spacing="8">DETAIL</text>
-</svg>

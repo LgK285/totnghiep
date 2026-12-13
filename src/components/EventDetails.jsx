@@ -27,7 +27,7 @@ export default function EventDetails({ invitation }) {
       <p className="text-center font-sans text-[0.68rem] tracking-[0.38em] text-rose uppercase">
         The gathering
       </p>
-      <h2 className="mt-3 text-center font-serif text-[clamp(2rem,4vw,3.5rem)]">Ngày lễ</h2>
+      <h2 className="mt-3 text-center font-serif text-[clamp(2rem,4vw,3.5rem)] text-rose">Ngày lễ</h2>
       <div className="mx-auto mt-10 mb-14 h-px w-24 shimmer-line" />
 
       <Countdown
@@ -36,7 +36,7 @@ export default function EventDetails({ invitation }) {
         expiredLabelEn={copy.celebrationBegunEn}
       />
 
-      <div className="mx-auto mt-16 grid max-w-3xl gap-10 border-y border-line py-12 md:grid-cols-3 md:gap-6">
+      <div className="mx-auto mt-16 grid max-w-3xl gap-5 rounded-[2rem] border border-line bg-paper/75 p-7 shadow-[0_20px_60px_-48px_rgba(41,72,95,0.55)] md:grid-cols-3 md:gap-6 md:p-9">
         <div className="text-center">
           <p className="font-sans text-[0.62rem] tracking-[0.3em] text-ink/45 uppercase">Ngày</p>
           <p className="mt-3 font-serif text-2xl leading-snug capitalize">

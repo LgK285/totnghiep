@@ -4,25 +4,25 @@
   --font-serif: 'Cormorant Garamond', 'Times New Roman', serif;
   --font-sans: 'Be Vietnam Pro', 'Segoe UI', sans-serif;
   --font-script: 'Great Vibes', 'Segoe Script', cursive;
-  --color-ivory: #fbf7f1;
-  --color-blush: #ebcfd3;
-  --color-rose: #bd8790;
-  --color-gold: #c6a56b;
-  --color-ink: #493b39;
-  --color-sage: #a4ae99;
-  --color-line: #e8dcd2;
-  --color-paper: #fffefc;
+  --color-ivory: #eef6fa;
+  --color-blush: #d4e5ef;
+  --color-rose: #385e7c;
+  --color-gold: #b99a61;
+  --color-ink: #29475f;
+  --color-sage: #a9c5b6;
+  --color-line: #d5e3e7;
+  --color-paper: #fffdf8;
 }
 
 :root {
-  --ivory: #fbf7f1;
-  --blush: #ebcfd3;
-  --rose: #bd8790;
-  --gold: #c6a56b;
-  --ink: #493b39;
-  --sage: #a4ae99;
-  --line: #e8dcd2;
-  --paper: #fffefc;
+  --ivory: #eef6fa;
+  --blush: #d4e5ef;
+  --rose: #385e7c;
+  --gold: #b99a61;
+  --ink: #29475f;
+  --sage: #a9c5b6;
+  --line: #d5e3e7;
+  --paper: #fffdf8;
   color: var(--ink);
   background: var(--ivory);
   font-family: var(--font-sans);
@@ -44,10 +44,9 @@ body,
 
 body {
   background:
-    radial-gradient(ellipse at 12% 0%, rgba(235, 207, 211, 0.38), transparent 46%),
-    radial-gradient(ellipse at 88% 18%, rgba(198, 165, 107, 0.12), transparent 40%),
-    radial-gradient(ellipse at 50% 100%, rgba(164, 174, 153, 0.16), transparent 48%),
-    var(--ivory);
+    radial-gradient(ellipse at 18% 18%, rgba(255, 255, 255, 0.72), transparent 32%),
+    radial-gradient(ellipse at 82% 76%, rgba(213, 233, 242, 0.72), transparent 34%),
+    linear-gradient(145deg, #dceaf0 0%, #bed3de 52%, #e8f2f5 100%);
   color: var(--ink);
   overflow-x: hidden;
 }
@@ -63,12 +62,402 @@ img {
 }
 
 ::selection {
-  background: rgba(189, 135, 144, 0.28);
+  background: rgba(212, 106, 126, 0.18);
   color: var(--ink);
+}
+
+main {
+  background:
+    radial-gradient(
+      ellipse at 50% 44%,
+      #f8fcff 0%,
+      rgba(248, 252, 255, 0.94) 34%,
+      rgba(234, 246, 255, 0.68) 63%,
+      transparent 100%
+    );
+}
+
+.sky-clouds {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.sky-clouds::before,
+.sky-clouds::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+}
+
+.sky-clouds::before {
+  background-image:
+    radial-gradient(ellipse 5.6rem 3.2rem at 0% 1%, #fff 58%, transparent 62%),
+    radial-gradient(ellipse 4.4rem 3.7rem at 7% 0%, #fff 58%, transparent 62%),
+    radial-gradient(ellipse 4.4rem 3.6rem at 100% 1%, #fff 58%, transparent 62%),
+    radial-gradient(ellipse 5.4rem 3.5rem at 94% 0%, #fff 58%, transparent 62%),
+    radial-gradient(ellipse 4.8rem 3.1rem at 0% 55%, #fff 58%, transparent 63%),
+    radial-gradient(ellipse 4.2rem 3.8rem at 3% 60%, #fff 58%, transparent 63%),
+    radial-gradient(ellipse 4.3rem 3.3rem at 100% 67%, #fff 58%, transparent 63%),
+    radial-gradient(ellipse 5rem 3.7rem at 96% 72%, #fff 58%, transparent 63%),
+    radial-gradient(ellipse 5.6rem 4rem at 0% 100%, #fff 58%, transparent 63%),
+    radial-gradient(ellipse 5rem 3.8rem at 9% 100%, #fff 58%, transparent 63%),
+    radial-gradient(ellipse 6rem 4rem at 100% 100%, #fff 58%, transparent 63%),
+    radial-gradient(ellipse 5rem 3.8rem at 91% 100%, #fff 58%, transparent 63%);
+  filter: drop-shadow(0 3px 4px rgba(255, 255, 255, 0.7));
+  opacity: 0.9;
+}
+
+.sky-clouds::after {
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.98) 0 2px, transparent 2.6px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.9) 0 1.5px, transparent 2px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.95) 0 2px, transparent 2.6px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.85) 0 1.5px, transparent 2px),
+    radial-gradient(ellipse at center, rgba(168, 220, 247, 0.8) 0 38%, transparent 42%);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 18px 24px;
+  background-position: 8% 12%, 87% 21%, 13% 82%, 92% 78%, 26% 43%;
+  opacity: 0.72;
+}
+
+.sky-star {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  color: #fff;
+  opacity: 0.9;
+}
+
+.sky-star::before,
+.sky-star::after {
+  content: '';
+  position: absolute;
+  background: currentColor;
+}
+
+.sky-star::before {
+  top: 0;
+  left: 7px;
+  width: 2px;
+  height: 16px;
+  border-radius: 100%;
+}
+
+.sky-star::after {
+  top: 7px;
+  left: 0;
+  width: 16px;
+  height: 2px;
+  border-radius: 100%;
+}
+
+.sky-star-one {
+  top: 7%;
+  left: 19%;
+}
+
+.sky-star-two {
+  top: 21%;
+  right: 12%;
+  transform: scale(0.75);
+}
+
+.sky-star-three {
+  right: 23%;
+  bottom: 17%;
+  transform: scale(1.15);
+}
+
+.sky-heart {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  background: #b6e2f7;
+  transform: rotate(-45deg);
+  opacity: 0.85;
+}
+
+.sky-heart::before,
+.sky-heart::after {
+  content: '';
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: inherit;
+}
+
+.sky-heart::before {
+  top: -4.5px;
+  left: 0;
+}
+
+.sky-heart::after {
+  top: 0;
+  left: 4.5px;
+}
+
+.sky-heart-one {
+  top: 43%;
+  left: 6%;
+}
+
+.sky-heart-two {
+  top: 27%;
+  right: 8%;
+  transform: rotate(-45deg) scale(0.8);
+}
+
+.sky-heart-three {
+  right: 22%;
+  bottom: 30%;
+  transform: rotate(-45deg) scale(1.1);
+}
+
+#message,
+#details,
+#schedule,
+#gallery,
+#rsvp {
+  scroll-margin-top: 1.5rem;
 }
 
 .paper-grain {
   position: relative;
+}
+
+.outer-satin {
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(255, 255, 255, 0.5), transparent 52%),
+    radial-gradient(ellipse at 2% 5%, rgba(255, 255, 255, 0.7), transparent 27%),
+    radial-gradient(ellipse at 98% 94%, rgba(224, 240, 246, 0.7), transparent 28%),
+    linear-gradient(145deg, #e1edf1 0%, #c6dce5 52%, #eaf3f6 100%);
+}
+
+.outer-satin::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(255, 255, 255, 0.95) 0 1px, transparent 3px),
+    radial-gradient(circle at 20% 28%, rgba(255, 255, 255, 0.8) 0 1.5px, transparent 4px),
+    radial-gradient(circle at 31% 9%, rgba(226, 244, 255, 0.92) 0 1px, transparent 3px),
+    radial-gradient(circle at 72% 15%, rgba(255, 255, 255, 0.9) 0 1.5px, transparent 4px),
+    radial-gradient(circle at 88% 24%, rgba(235, 247, 255, 0.95) 0 1px, transparent 3px),
+    radial-gradient(circle at 14% 66%, rgba(255, 255, 255, 0.85) 0 1px, transparent 3px),
+    radial-gradient(circle at 80% 58%, rgba(255, 255, 255, 0.92) 0 1.5px, transparent 4px),
+    radial-gradient(circle at 29% 88%, rgba(226, 244, 255, 0.92) 0 1px, transparent 3px),
+    radial-gradient(circle at 94% 84%, rgba(255, 255, 255, 0.85) 0 1.5px, transparent 4px),
+    radial-gradient(circle at 43% 23%, rgba(255, 255, 255, 0.72) 0 1px, transparent 3px),
+    radial-gradient(circle at 60% 78%, rgba(255, 255, 255, 0.78) 0 1px, transparent 3px),
+    radial-gradient(circle at 6% 46%, rgba(230, 245, 255, 0.75) 0 1px, transparent 3px),
+    radial-gradient(circle at 96% 40%, rgba(255, 255, 255, 0.82) 0 1px, transparent 3px);
+  opacity: 0.82;
+}
+
+.outer-sparkles {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+}
+
+.satin-star-one {
+  top: 16%;
+  left: 12%;
+  transform: scale(1.3);
+}
+
+.satin-star-two {
+  top: 22%;
+  right: 15%;
+}
+
+.satin-star-three {
+  bottom: 24%;
+  left: 18%;
+  transform: scale(0.8);
+}
+
+.satin-star-four {
+  right: 12%;
+  bottom: 18%;
+  transform: scale(1.25);
+}
+
+.outer-satin .sky-star {
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.9));
+}
+
+.envelope-front {
+  border-top: 1px solid #abc8d5;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.5), transparent 38%),
+    linear-gradient(180deg, #d7e8ee, #a9c7d4);
+}
+
+.invitation-envelope {
+  position: relative;
+  width: min(94vw, 35rem, 84svh);
+  aspect-ratio: 600 / 570;
+  margin-inline: auto;
+  container-type: inline-size;
+  filter: drop-shadow(0 20px 26px rgba(58, 86, 108, 0.24));
+}
+
+.invitation-envelope__back {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.invitation-envelope__svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.invitation-card {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.invitation-card__art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.invitation-card__content {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  pointer-events: none;
+}
+
+.invitation-card__content h1 {
+  position: absolute;
+  top: 20.4%;
+  width: 86%;
+  margin: 0;
+  color: #264b6d;
+  font-family: var(--font-serif);
+  font-size: clamp(1.45rem, 6.2vw, 2.95rem);
+  font-size: 8.15cqw;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  line-height: 1.04;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.invitation-card__subtitle {
+  position: absolute;
+  top: 30.8%;
+  margin: 0;
+  color: #a6884e;
+  font-family: var(--font-serif);
+  font-size: clamp(0.62rem, 2.3vw, 1.02rem);
+  font-size: 2.75cqw;
+  font-weight: 500;
+  letter-spacing: 0.085em;
+  white-space: nowrap;
+}
+
+.invitation-card__script {
+  position: absolute;
+  top: 37.2%;
+  margin: 0;
+  color: #325472;
+  font-family: var(--font-script);
+  font-size: clamp(1.1rem, 4.4vw, 1.95rem);
+  font-size: 5.1cqw;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.invitation-open {
+  position: absolute;
+  top: 44.8%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9cqw;
+  padding: 0.9cqw 1.6cqw;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #274763;
+  cursor: pointer;
+  pointer-events: auto;
+  font-family: var(--font-sans);
+}
+
+.invitation-open:disabled {
+  cursor: default;
+}
+
+.invitation-open svg {
+  width: 1.55rem;
+  height: 1.55rem;
+  width: 4.9cqw;
+  height: 4.9cqw;
+  flex-shrink: 0;
+}
+
+.invitation-open span {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15cqw;
+  line-height: 1.1;
+}
+
+.invitation-open strong {
+  font-size: 0.62rem;
+  font-size: 1.95cqw;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.invitation-open small {
+  font-size: 0.52rem;
+  font-size: 1.58cqw;
+  letter-spacing: 0.04em;
+  color: #3a5a75;
+}
+
+.invitation-seal-wrap {
+  position: absolute;
+  z-index: 6;
+  top: 82.2%;
+  left: 50%;
+  width: 4.8rem;
+  height: 4.8rem;
+  width: 16.8cqw;
+  height: 16.8cqw;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.invitation-seal-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .paper-grain::before {
@@ -95,8 +484,9 @@ img {
   gap: 0.6rem;
   min-height: 2.85rem;
   padding: 0.7rem 1.45rem;
-  border: 1px solid var(--gold);
-  background: var(--paper);
+  border: 1px solid color-mix(in srgb, var(--rose) 72%, white);
+  border-radius: 999px;
+  background: rgba(251, 253, 252, 0.92);
   color: var(--ink);
   font-size: 0.68rem;
   letter-spacing: 0.28em;
@@ -147,7 +537,7 @@ img {
   padding: 0.7rem;
   background: var(--paper);
   border: 1px solid var(--line);
-  box-shadow: 0 22px 48px -34px rgba(73, 59, 57, 0.42);
+  box-shadow: 0 22px 48px -34px rgba(41, 72, 95, 0.42);
 }
 
 .portrait-mat::before {
@@ -191,7 +581,7 @@ textarea:focus-visible {
   position: relative;
   background: var(--paper);
   border: 1px solid var(--line);
-  box-shadow: 0 18px 40px -28px rgba(73, 59, 57, 0.45);
+  box-shadow: 0 18px 40px -28px rgba(41, 72, 95, 0.45);
 }
 
 .frame-photo::after {
@@ -206,19 +596,39 @@ textarea:focus-visible {
   width: 3.4rem;
   height: 3.4rem;
   border-radius: 50%;
-  background:
-    radial-gradient(circle at 35% 30%, #d7a3aa, var(--rose) 55%, #9a6a72);
+  background: radial-gradient(circle at 35% 30%, #d8ebfb, #83a9cf 58%, #638ab5);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.35),
-    0 8px 16px -10px rgba(73, 59, 57, 0.55);
-  border: 1px solid color-mix(in srgb, var(--gold) 70%, var(--rose));
+    0 8px 16px -10px rgba(41, 72, 95, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+}
+
+.ribbon-bow {
+  width: 3.75rem;
+  height: 2.5rem;
+  filter: drop-shadow(0 3px 4px rgba(48, 79, 112, 0.28));
+  transition: opacity 0.25s ease;
+}
+
+.ribbon-bow.invitation-ribbon {
+  width: 22%;
+  height: 43%;
+  transform: rotate(2deg);
+  transform-origin: top right;
+  filter: drop-shadow(0 5px 5px rgba(58, 88, 108, 0.24));
+}
+
+.ribbon-bow__art {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .petal {
   position: absolute;
   width: 14px;
   height: 22px;
-  background: radial-gradient(circle at 30% 30%, #f7e4e6, var(--blush) 60%, var(--rose));
+  background: radial-gradient(circle at 30% 30%, #ffffff, var(--blush) 60%, var(--rose));
   border-radius: 70% 70% 60% 60%;
   opacity: 0.45;
   animation: petal-drift 18s linear infinite;

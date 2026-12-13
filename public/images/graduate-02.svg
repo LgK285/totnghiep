@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMid slice">
-  <rect width="900" height="900" fill="#dccfc3"/>
-  <circle cx="620" cy="180" r="140" fill="#ebcfd3" opacity=".7"/>
-  <circle cx="300" cy="520" r="200" fill="#a4ae99" opacity=".28"/>
-  <circle cx="450" cy="380" r="100" fill="#efd5c8"/>
-  <path d="M300 900c20-220 70-320 150-360 80 20 140 18 210-10 20 90 80 250 90 370" fill="#5a4844"/>
-  <ellipse cx="160" cy="700" rx="28" ry="50" fill="#bd8790" opacity=".55"/>
-  <ellipse cx="210" cy="720" rx="22" ry="40" fill="#ebcfd3"/>
-</svg>

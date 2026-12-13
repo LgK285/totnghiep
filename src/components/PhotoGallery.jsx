@@ -28,12 +28,12 @@ export default function PhotoGallery({ invitation }) {
       <p className="text-center font-sans text-[0.68rem] tracking-[0.38em] text-rose uppercase">
         Portraits
       </p>
-      <h2 className="mt-3 text-center font-serif text-[clamp(2rem,4vw,3.5rem)]">Khoảnh khắc</h2>
+      <h2 className="mt-3 text-center font-serif text-[clamp(2rem,4vw,3.5rem)] text-rose">Khoảnh khắc</h2>
       <p className="mx-auto mt-4 max-w-md text-center font-sans text-sm text-ink/55">
-        Một số khoảnh khắc đáng nhớ trước buổi lễ tốt nghiệp của mình.
+        Một chiếc album nho nhỏ ghi lại những khoảnh khắc xinh xẻo trước khi gia nhập thị trường lao động
       </p>
 
-      <div className="mt-12 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5">
+      <div className="mt-12 grid grid-cols-2 gap-3 rounded-[2rem] border border-line/80 bg-blush/25 p-3 md:grid-cols-3 md:gap-5 md:p-5">
         {images.map((image, i) => (
           <motion.button
             type="button"

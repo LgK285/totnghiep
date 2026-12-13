@@ -30,7 +30,7 @@ export default function GalleryLightbox({ images, index, onClose, onPrev, onNext
     <AnimatePresence>
       {open && photo ? (
         <motion.div
-          className="fixed inset-0 z-[80] flex items-center justify-center overflow-hidden bg-[rgba(73,59,57,0.9)] p-16"
+          className="fixed inset-0 z-[80] flex items-center justify-center overflow-hidden bg-[rgba(41,72,95,0.92)] p-16"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}

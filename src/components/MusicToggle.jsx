@@ -42,7 +42,7 @@ const MusicToggle = forwardRef(function MusicToggle({ music, visible }, ref) {
     >
       <button
         type="button"
-        className="flex h-14 w-14 items-center justify-center rounded-full border border-gold/70 bg-paper text-ink shadow-[0_10px_24px_-16px_rgba(73,59,57,0.7)]"
+        className="flex h-14 w-14 items-center justify-center rounded-full border border-gold/70 bg-paper text-ink shadow-[0_10px_24px_-16px_rgba(41,72,95,0.7)]"
         onClick={toggle}
         aria-pressed={playing}
         aria-label={playing ? 'Tắt nhạc nền' : 'Bật nhạc nền'}

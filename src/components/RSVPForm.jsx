@@ -59,11 +59,11 @@ export default function RSVPForm({ invitation }) {
       id="rsvp"
       className="mx-auto max-w-[1100px] px-[clamp(1.25rem,4vw,2rem)] py-16 md:py-24"
     >
-      <div className="mx-auto max-w-xl border border-line bg-paper/80 px-6 py-12 md:px-12">
+      <div className="mx-auto max-w-xl rounded-[2rem] border border-line bg-paper/90 px-6 py-12 shadow-[0_24px_70px_-48px_rgba(41,72,95,0.58)] md:px-12">
         <p className="text-center font-sans text-[0.68rem] tracking-[0.38em] text-rose uppercase">
           Kindly reply
         </p>
-        <h2 className="mt-3 text-center font-serif text-[clamp(2rem,4vw,3.4rem)]">{rsvp.title}</h2>
+        <h2 className="mt-3 text-center font-serif text-[clamp(2rem,4vw,3.4rem)] text-rose">{rsvp.title}</h2>
         <p className="mt-3 text-center font-sans text-sm text-ink/60">{rsvp.subtitle}</p>
 
         {status === 'success' ? (

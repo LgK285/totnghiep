@@ -7,13 +7,13 @@ export const invitation = {
     honorific: 'Cử nhân',
   },
   school: {
-    name: 'Trung Tâm Hội Nghị',
+    name: 'FPT University',
     faculty: 'Truyền Thông Đa Phương Tiện',
-    note: 'Sự Hiện Diện Của Bạn Là Niềm Vinh Dự Lớn Nhất Của Mình',
+    note: 'Rất Mong Chờ Sự Hiện Diện Của Các Ngoan Xink Iuuuuu',
   },
   event: {
     title: 'Lễ Tốt Nghiệp',
-    kicker: 'Trân trọng kính mời bạn ',
+    kicker: 'Trân trọng kính mời các ngoan xink iuuuuu',
     dateISO: '2026-12-20T06:30:00+07:00',
     endISO: '2026-12-20T11:30:00+07:00',
     timezone: 'Quy Nhơn',
@@ -24,21 +24,22 @@ export const invitation = {
   copy: {
     invitedLabel: 'YOU ARE INVITED',
     occasionLabel: 'GRADUATION CELEBRATION',
-    openingNote: 'Trân trọng kính mời bạn đến dự lễ tốt nghiệp.',
+    openingNote: 'Trân trọng kính mời các ngoan xink iuuuuu đến dự lễ tốt nghiệp.',
     heroInvite:
-      'Với lòng biết ơn và niềm vui trọn vẹn, mình kính mời bạn hiện diện trong buổi lễ tốt nghiệp — một chương mới bắt đầu.',
+      `Ting ting! Một chiếc bằng tốt nghiệp sắp được trao, một cột mốc mới sắp được mở ra! Mình đã chính thức đi đến chặng cuối của hành trình sinh viên. 
+      Mời bạn hãy đến chung vui và chứng kiến khoảnh khắc đáng nhớ này cùng mình nhaaaa!`,
     exploreCta: 'Khám phá lời mời',
     openCta: 'Mở thiệp',
-    messageTitle: 'With joy and gratitude',
-    message: `Thân gửi những người mình yêu quý,
+    messageTitle: 'ĐÔI LỜI GỬI ĐẾN CÁC NGOAN XINK IUUUUU',
+    message: `Gửi những người iu dấu của toiii! 💗
 
-Nếu không có bạn, hành trình này sẽ không đủ ấm áp để kể lại. Mình muốn dành ngày đặc biệt này bên cạnh gia đình, thầy cô và bạn bè — những người đã cùng mình đi qua những mùa thi, những đêm thức và những niềm vui nhỏ.
+Vậy là sau bao ngày tháng bị deadline dí, toii cũng sắp được làm tân cử nhân rồi đây! Một hành trình thật nhiều kỷ niệm đã đi đến hồi kết, và sẽ càng tuyệt vời hơn nếu có sự góp mặt của những người thương trong ngày đặc biệt này.
 
-Rất mong được gặp bạn, được ôm bạn, và được cảm ơn bạn bằng một buổi sáng dịu dàng.
+Cảm ơn mọi người vì đã luôn yêu thương, đồng hành và góp phần làm thanh xuân của toii thêm rực rỡ.
 
-Hẹn gặp bạn trong ngày lễ.`,
+Nhớ đến chung vui, chụp thật nhiều hình đẹp và cùng toii tạo nên một chiếc kỷ niệm đáng nhớ nhaaa! 🥰`,
     thankYou:
-      'Cảm ơn bạn đã hiện diện trong một chương rất đẹp của đời mình. Mãi nhớ khoảnh khắc này.',
+      'CAM ON VI DA DEN',
     celebrationBegun: 'Sự kiện đã diễn ra',
     celebrationBegunEn: 'The celebration has begun',
   },
@@ -107,7 +108,7 @@ Hẹn gặp bạn trong ngày lễ.`,
     guestCountEnabled: true,
     maxGuests: 4,
     successNote:
-      'Cảm ơn bạn. Lời xác nhận đã được ghi nhận trên trình duyệt này — phiên bản hiện tại chưa gửi tới máy chủ.',
+      'Xác Nhận Thành Công, Sớm Gặp Các Ngoan Xink Iuuuuu Nhé! 💗',
   },
   music: {
     enabled: true,

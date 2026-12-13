@@ -47,7 +47,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-svh bg-ivory text-ink">
+    <div className="relative isolate min-h-svh bg-transparent text-ink">
       <AnimatePresence>
         {showCover ? (
           <OpeningCover
@@ -60,9 +60,17 @@ export default function App() {
       </AnimatePresence>
 
       <main
-        className={opened ? 'relative z-0' : 'invisible h-0 overflow-hidden'}
+        className={opened ? 'relative z-10 isolate' : 'invisible h-0 overflow-hidden'}
         aria-hidden={!opened}
       >
+        <div className="sky-clouds" aria-hidden="true">
+          <span className="sky-star sky-star-one" />
+          <span className="sky-star sky-star-two" />
+          <span className="sky-star sky-star-three" />
+          <span className="sky-heart sky-heart-one" />
+          <span className="sky-heart sky-heart-two" />
+          <span className="sky-heart sky-heart-three" />
+        </div>
         <HeroSection invitation={invitation} onExplore={() => scrollTo('message')} />
         <PersonalMessage invitation={invitation} />
         <EventDetails invitation={invitation} />
