@@ -1,5 +1,6 @@
 import { AnimatePresence } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
+import ConfettiBurst from './components/ConfettiBurst'
 import EventDetails from './components/EventDetails'
 import EventSchedule from './components/EventSchedule'
 import Footer from './components/Footer'
@@ -80,6 +81,7 @@ export default function App() {
         <Footer invitation={invitation} onBackToTop={backToTop} />
       </main>
 
+      <ConfettiBurst active={opened} />
       <MusicToggle ref={musicToggleRef} music={invitation.music} visible={opened} />
     </div>
   )

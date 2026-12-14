@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from 'motion/react'
 import { ChevronLeft, ChevronRight, X } from 'lucide-react'
 import { useEffect, useRef } from 'react'
+import { createPortal } from 'react-dom'
 
 export default function GalleryLightbox({ images, index, onClose, onPrev, onNext }) {
   const open = index !== null
@@ -26,7 +27,7 @@ export default function GalleryLightbox({ images, index, onClose, onPrev, onNext
     }
   }, [open, onClose, onPrev, onNext])
 
-  return (
+  const content = (
     <AnimatePresence>
       {open && photo ? (
         <motion.div
@@ -48,7 +49,7 @@ export default function GalleryLightbox({ images, index, onClose, onPrev, onNext
           <button
             ref={closeRef}
             type="button"
-            className="fixed top-[max(1rem,env(safe-area-inset-top))] right-[max(1rem,env(safe-area-inset-right))] z-10 text-paper"
+            className="fixed top-[max(1rem,env(safe-area-inset-top))] left-[max(1rem,env(safe-area-inset-left))] z-10 flex h-11 w-11 items-center justify-center rounded-full text-paper"
             onClick={onClose}
             aria-label="Đóng"
           >
@@ -80,4 +81,7 @@ export default function GalleryLightbox({ images, index, onClose, onPrev, onNext
       ) : null}
     </AnimatePresence>
   )
+
+  if (typeof document === 'undefined') return content
+  return createPortal(content, document.body)
 }

@@ -68,7 +68,7 @@ Nhớ đến chung vui, chụp thật nhiều hình đẹp và cùng toii tạo 
   heroPhotos: {
     main: {
       src: '/images/tuanh1.jpg',
-      objectPosition: '50% 18%',
+      objectPosition: '50% 100%',
     },
     // accent: {
     //   src: '/images/tuanh4.jpg',
@@ -89,7 +89,7 @@ Nhớ đến chung vui, chụp thật nhiều hình đẹp và cùng toii tạo 
       objectPosition: '20% 20%',
     },
     {
-      src: '/images/tuanh5.jpg',
+      src: '/images/tuanh8.jpg',
       objectPosition: '50% 20%',
     },
     {
