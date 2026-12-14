@@ -109,6 +109,7 @@ Nhớ đến chung vui, chụp thật nhiều hình đẹp và cùng toii tạo 
     maxGuests: 4,
     successNote:
       'Xác Nhận Thành Công, Sớm Gặp Các Ngoan Xink Iuuuuu Nhé! 💗',
+    declineNote: 'Duyên Mình Lỡ Rồi Sao🥀',
   },
   music: {
     enabled: true,

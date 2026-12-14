@@ -36,7 +36,7 @@ const MusicToggle = forwardRef(function MusicToggle({ music, visible }, ref) {
 
   return (
     <div
-      className={`fixed top-[max(1rem,env(safe-area-inset-top))] left-[max(1rem,env(safe-area-inset-left))] z-40 ${
+      className={`fixed top-[max(1rem,env(safe-area-inset-top))] right-[max(1rem,env(safe-area-inset-right))] z-40 flex flex-col items-end ${
         visible ? 'visible' : 'invisible'
       }`}
     >
@@ -58,7 +58,7 @@ const MusicToggle = forwardRef(function MusicToggle({ music, visible }, ref) {
         </span>
       </button>
       {error ? (
-        <p className="mt-2 max-w-[12rem] text-left font-sans text-[0.7rem] text-rose">{error}</p>
+        <p className="mt-2 max-w-[12rem] text-right font-sans text-[0.7rem] text-rose">{error}</p>
       ) : null}
       <audio
         ref={audioRef}

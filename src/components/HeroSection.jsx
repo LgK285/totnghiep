@@ -19,13 +19,8 @@ export default function HeroSection({ invitation, onExplore }) {
         <h1 className="mt-4 font-serif text-[clamp(2.5rem,6vw,5.1rem)] leading-[0.95] font-medium text-rose">
           {event.title}
         </h1>
-        <p className="mt-5 flex items-baseline gap-2 whitespace-nowrap">
-          <span className="font-serif text-[clamp(1.7rem,6vw,3rem)] leading-[1.15] font-medium text-rose">
-            {graduate.fullName.slice(0, -graduate.firstName.length).trim()}
-          </span>
-          <span className="font-script text-[clamp(1.9rem,6vw,2.9rem)] leading-none text-rose">
-            {graduate.firstName}
-          </span>
+        <p className="mt-5 font-script text-[clamp(2.05rem,6.2vw,3.3rem)] leading-[1.15] font-normal text-rose whitespace-nowrap">
+          {graduate.fullName}
         </p>
         <p className="mt-3 font-sans text-[0.72rem] tracking-[0.32em] text-ink/55 uppercase">
           Student {graduate.classOf}

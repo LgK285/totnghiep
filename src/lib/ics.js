@@ -1,5 +1,43 @@
 import { getTimeParts } from './datetime'
 
+const DEFAULT_TZ = 'Asia/Ho_Chi_Minh'
+
+function resolveTimeZone(timezone) {
+  if (!timezone) return DEFAULT_TZ
+  try {
+    new Intl.DateTimeFormat('en-US', { timeZone: timezone })
+    return timezone
+  } catch {
+    return DEFAULT_TZ
+  }
+}
+
+function toGoogleUtcStamp(iso) {
+  const date = new Date(iso)
+  if (Number.isNaN(date.getTime())) return ''
+  return date
+    .toISOString()
+    .replace(/[-:]/g, '')
+    .replace(/\.\d{3}/, '')
+}
+
+export function getGoogleCalendarUrl({ title, description, location, dateISO, endISO, timezone }) {
+  const start = toGoogleUtcStamp(dateISO)
+  const end = toGoogleUtcStamp(endISO)
+  if (!start || !end) return ''
+
+  const params = new URLSearchParams({
+    action: 'TEMPLATE',
+    text: title || '',
+    dates: `${start}/${end}`,
+    details: description || '',
+    location: location || '',
+    ctz: resolveTimeZone(timezone),
+  })
+
+  return `https://calendar.google.com/calendar/render?${params.toString()}`
+}
+
 function escapeIcs(value) {
   return String(value || '')
     .replace(/\\/g, '\\\\')
@@ -26,8 +64,9 @@ function icsStamp(parts) {
 }
 
 export function buildIcs({ title, description, location, dateISO, endISO, timezone }) {
-  const start = getTimeParts(dateISO, timezone)
-  const end = getTimeParts(endISO, timezone)
+  const tz = resolveTimeZone(timezone)
+  const start = getTimeParts(dateISO, tz)
+  const end = getTimeParts(endISO, tz)
   if (!start || !end) return null
 
   const stamp = new Date()
@@ -42,7 +81,7 @@ export function buildIcs({ title, description, location, dateISO, endISO, timezo
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'BEGIN:VTIMEZONE',
-    `TZID:${timezone}`,
+    `TZID:${tz}`,
     'BEGIN:STANDARD',
     'DTSTART:19700101T000000',
     'TZOFFSETFROM:+0700',
@@ -53,8 +92,8 @@ export function buildIcs({ title, description, location, dateISO, endISO, timezo
     'BEGIN:VEVENT',
     `UID:graduation-${start.year}${start.month}${start.day}@invitation.local`,
     `DTSTAMP:${stamp}`,
-    `DTSTART;TZID=${timezone}:${icsStamp(start)}`,
-    `DTEND;TZID=${timezone}:${icsStamp(end)}`,
+    `DTSTART;TZID=${tz}:${icsStamp(start)}`,
+    `DTEND;TZID=${tz}:${icsStamp(end)}`,
     `SUMMARY:${escapeIcs(title)}`,
     `DESCRIPTION:${escapeIcs(description)}`,
     `LOCATION:${escapeIcs(location)}`,

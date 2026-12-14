@@ -1,22 +1,29 @@
-import { CalendarPlus, MapPin } from 'lucide-react'
+import { CalendarPlus, Download, ExternalLink, MapPin } from 'lucide-react'
+import { useState } from 'react'
 import { getMapsUrl } from '../data/invitation'
 import { formatEventDate, formatEventTime } from '../lib/datetime'
-import { downloadIcs } from '../lib/ics'
+import { downloadIcs, getGoogleCalendarUrl } from '../lib/ics'
 import Countdown from './Countdown'
 import SectionReveal from './SectionReveal'
 
 export default function EventDetails({ invitation }) {
   const { event, copy, school, graduate } = invitation
+  const [calendarOpen, setCalendarOpen] = useState(false)
 
-  function handleCalendar() {
-    downloadIcs({
-      title: `${event.title} — ${graduate.fullName}`,
-      description: copy.heroInvite,
-      location: `${event.venueName}, ${event.address}`,
-      dateISO: event.dateISO,
-      endISO: event.endISO,
-      timezone: event.timezone,
-    })
+  const calendarEvent = {
+    title: `${event.title} — ${graduate.fullName}`,
+    description: copy.heroInvite,
+    location: `${event.venueName}, ${event.address}`,
+    dateISO: event.dateISO,
+    endISO: event.endISO,
+    timezone: event.timezone,
+  }
+
+  const googleCalendarUrl = getGoogleCalendarUrl(calendarEvent)
+
+  function handleDownloadIcs() {
+    downloadIcs(calendarEvent)
+    setCalendarOpen(false)
   }
 
   return (
@@ -69,11 +76,35 @@ export default function EventDetails({ invitation }) {
           <MapPin size={15} aria-hidden="true" />
           Xem bản đồ
         </a>
-        <button type="button" className="btn-invite" onClick={handleCalendar}>
+        <button
+          type="button"
+          className="btn-invite"
+          onClick={() => setCalendarOpen((prev) => !prev)}
+          aria-expanded={calendarOpen}
+        >
           <CalendarPlus size={15} aria-hidden="true" />
           Thêm vào lịch
         </button>
       </div>
+
+      {calendarOpen ? (
+        <div className="mx-auto mt-4 flex max-w-md flex-wrap items-center justify-center gap-3 rounded-2xl border border-line bg-paper/90 px-4 py-3 shadow-[0_16px_38px_-28px_rgba(41,72,95,0.45)]">
+          <a
+            className="btn-invite"
+            href={googleCalendarUrl}
+            target="_blank"
+            rel="noreferrer"
+            onClick={() => setCalendarOpen(false)}
+          >
+            <ExternalLink size={14} aria-hidden="true" />
+            Google Calendar
+          </a>
+          <button type="button" className="btn-invite" onClick={handleDownloadIcs}>
+            <Download size={14} aria-hidden="true" />
+            Tải file (.ics)
+          </button>
+        </div>
+      ) : null}
     </SectionReveal>
   )
 }

@@ -68,7 +68,9 @@ export default function RSVPForm({ invitation }) {
 
         {status === 'success' ? (
           <p className="mt-10 text-center font-serif text-xl leading-relaxed text-ink/80" role="status">
-            {rsvp.successNote}
+            {values.attending === 'no'
+              ? (rsvp.declineNote ?? 'Rất tiếc vì không thể gặp được bạn')
+              : rsvp.successNote}
           </p>
         ) : (
           <form className="mt-10 space-y-7" onSubmit={handleSubmit} noValidate>
