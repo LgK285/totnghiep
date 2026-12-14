@@ -3,7 +3,7 @@ export const invitation = {
     fullName: 'Trần Lê Tú Anh',
     firstName: 'Tú Anh',
     signature: 'Trần Lê Tú Anh',
-    classOf: 'FPTU 2026',
+    // classOf: 'FPTU 2026',
     honorific: 'Cử nhân',
   },
   school: {

@@ -22,9 +22,9 @@ export default function HeroSection({ invitation, onExplore }) {
         <p className="mt-5 font-script text-[clamp(2.05rem,6.2vw,3.3rem)] leading-[1.15] font-normal text-rose whitespace-nowrap">
           {graduate.fullName}
         </p>
-        <p className="mt-3 font-sans text-[0.72rem] tracking-[0.32em] text-ink/55 uppercase">
+        {/* <p className="mt-3 font-sans text-[0.72rem] tracking-[0.32em] text-ink/55 uppercase">
           Student {graduate.classOf}
-        </p>
+        </p> */}
         <p className="mt-1 font-serif text-lg text-ink/70 italic">
           {graduate.honorific} · {school.faculty}
         </p>
