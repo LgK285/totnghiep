@@ -15,6 +15,7 @@ export default function FramedPhoto({
   src,
   alt,
   objectPosition = '50% 20%',
+  fit = 'cover',
   className = '',
   imgClassName = '',
   framed = true,
@@ -29,7 +30,7 @@ export default function FramedPhoto({
         <img
           src={src}
           alt={alt}
-          className={`h-full w-full object-cover ${imgClassName}`}
+          className={`h-full w-full ${fit === 'contain' ? 'object-contain' : 'object-cover'} ${imgClassName}`}
           style={{ objectPosition }}
           onError={() => setFailed(true)}
         />

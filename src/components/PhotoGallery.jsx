@@ -38,7 +38,11 @@ export default function PhotoGallery({ invitation }) {
           <motion.button
             type="button"
             key={`${image.src}-${i}`}
-            className="aspect-[4/5] w-full cursor-pointer overflow-hidden border-0 bg-transparent p-0"
+            className={`w-full cursor-pointer overflow-hidden border-0 bg-transparent p-0 ${
+              i === 0
+                ? 'col-span-2 aspect-[3/2] md:col-span-3 md:aspect-[3/2]'
+                : 'aspect-[4/5]'
+            }`}
             onClick={() => openAt(i)}
             whileHover={{ scale: 1.012 }}
             transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
@@ -48,8 +52,13 @@ export default function PhotoGallery({ invitation }) {
               src={image.src}
               alt={image.alt}
               objectPosition={image.objectPosition}
+              fit={i === 0 ? 'contain' : 'cover'}
               className="h-full w-full transition-shadow duration-300 hover:shadow-xl"
-              imgClassName="h-full w-full transition-transform duration-700 ease-out hover:scale-[1.04]"
+              imgClassName={
+                i === 0
+                  ? 'h-full w-full'
+                  : 'h-full w-full transition-transform duration-700 ease-out hover:scale-[1.04]'
+              }
             />
           </motion.button>
         ))}

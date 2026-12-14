@@ -77,6 +77,10 @@ Nhớ đến chung vui, chụp thật nhiều hình đẹp và cùng toii tạo 
   },
   gallery: [
     {
+      src: '/images/tuanh9.jpg',
+      objectPosition: '50% 50%',
+    },
+    {
       src: '/images/tuanh4.jpg',
       objectPosition: '50% 18%',
     },
